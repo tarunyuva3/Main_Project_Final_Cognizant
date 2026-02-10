@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-10T21:40:41 IST" name="Airbnb Suite" finished-at="2026-02-10T21:43:18 IST" duration-ms="157195">
+    <groups>
+    </groups>
+    <test started-at="2026-02-10T21:40:41 IST" name="Chrome Tests" finished-at="2026-02-10T21:43:18 IST" duration-ms="157195">
+      <class name="tests.HomeTests">
+        <test-method signature="TC01_validateHomeBookingFlow(java.lang.String,java.lang.String)[pri:0, instance:tests.HomeTests@a22cb6a]" started-at="2026-02-10T21:40:41 IST" name="TC01_validateHomeBookingFlow" finished-at="2026-02-10T21:41:34 IST" duration-ms="52597" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_validateHomeBookingFlow -->
+      </class> <!-- tests.HomeTests -->
+      <class name="tests.ExperienceTests">
+        <test-method is-config="true" signature="setUpExp(java.lang.String,java.lang.String)[pri:0, instance:tests.ExperienceTests@4d9ac0b4]" started-at="2026-02-10T21:41:34 IST" name="setUpExp" finished-at="2026-02-10T21:41:42 IST" duration-ms="8188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpExp -->
+        <test-method signature="TC06_validateExperienceBookingFlow()[pri:1, instance:tests.ExperienceTests@4d9ac0b4]" started-at="2026-02-10T21:41:42 IST" name="TC06_validateExperienceBookingFlow" finished-at="2026-02-10T21:41:59 IST" duration-ms="17178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC06_validateExperienceBookingFlow -->
+        <test-method signature="validateExperienceBookingPage()[pri:2, instance:tests.ExperienceTests@4d9ac0b4]" started-at="2026-02-10T21:41:59 IST" name="validateExperienceBookingPage" finished-at="2026-02-10T21:42:18 IST" depends-on-methods="tests.ExperienceTests.TC06_validateExperienceBookingFlow" duration-ms="18345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateExperienceBookingPage -->
+        <test-method is-config="true" signature="tearDownExp()[pri:0, instance:tests.ExperienceTests@4d9ac0b4]" started-at="2026-02-10T21:42:18 IST" name="tearDownExp" finished-at="2026-02-10T21:42:28 IST" duration-ms="10001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownExp -->
+      </class> <!-- tests.ExperienceTests -->
+      <class name="tests.ServiceTests">
+        <test-method is-config="true" signature="setUpExp(java.lang.String,java.lang.String)[pri:0, instance:tests.ServiceTests@130dca52]" started-at="2026-02-10T21:42:28 IST" name="setUpExp" finished-at="2026-02-10T21:42:36 IST" duration-ms="7852" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpExp -->
+        <test-method signature="TC11_validateServiceBookingFlow()[pri:3, instance:tests.ServiceTests@130dca52]" started-at="2026-02-10T21:42:36 IST" name="TC11_validateServiceBookingFlow" finished-at="2026-02-10T21:42:53 IST" duration-ms="16985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC11_validateServiceBookingFlow -->
+        <test-method signature="validateServiceBookingPage()[pri:4, instance:tests.ServiceTests@130dca52]" started-at="2026-02-10T21:42:53 IST" name="validateServiceBookingPage" finished-at="2026-02-10T21:43:10 IST" depends-on-methods="tests.ServiceTests.TC11_validateServiceBookingFlow" duration-ms="17210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateServiceBookingPage -->
+        <test-method is-config="true" signature="tearDownExp()[pri:0, instance:tests.ServiceTests@130dca52]" started-at="2026-02-10T21:43:10 IST" name="tearDownExp" finished-at="2026-02-10T21:43:18 IST" duration-ms="8451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownExp -->
+      </class> <!-- tests.ServiceTests -->
+    </test> <!-- Chrome Tests -->
+  </suite> <!-- Airbnb Suite -->
+</testng-results>
